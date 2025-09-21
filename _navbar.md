@@ -1,0 +1,6 @@
+* [🏠 Home](/)
+* [📚 Modules](modules/)
+* [💻 Exercises](exercises/)
+* [🚀 Projects](projects/)
+* [🇧🇷 Brazilian Context](modules/10-brazilian-context/)
+* [📊 Progress](progress/)
